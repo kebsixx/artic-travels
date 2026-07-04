@@ -1,0 +1,126 @@
+import type { Region, Resort, Lodging, Pass } from '@/types';
+
+export const mockRegions: Region[] = [
+  {
+    id: 'mock-region-1',
+    name: 'The Alps',
+    description: 'Experience the pinnacle of European winter luxury across France, Switzerland, and Italy\'s most prestigious peaks.',
+    image_url: 'https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?q=80&w=800&auto=format&fit=crop',
+    is_active: true,
+    created_at: new Date().toISOString(),
+  },
+  {
+    id: 'mock-region-2',
+    name: 'Hokkaido',
+    description: 'Japan\'s premier powder snow destination offering unparalleled skiing and authentic cultural experiences.',
+    image_url: 'https://images.unsplash.com/photo-1548323402-c1d4dc22e544?q=80&w=800&auto=format&fit=crop',
+    is_active: true,
+    created_at: new Date().toISOString(),
+  },
+  {
+    id: 'mock-region-3',
+    name: 'The Rockies',
+    description: 'North America\'s most spectacular mountain range offering world-class skiing and breathtaking vistas.',
+    image_url: 'https://images.unsplash.com/photo-1419242902214-272b3f66ee7a?q=80&w=800&auto=format&fit=crop',
+    is_active: true,
+    created_at: new Date().toISOString(),
+  },
+];
+
+export const mockResorts: Resort[] = [
+  {
+    id: 'mock-resort-1',
+    region_id: 'mock-region-1',
+    name: 'Zermatt Luxury Ski',
+    description: 'Legendary Swiss Alpine resort beneath the iconic Matterhorn, offering unparalleled luxury and skiing excellence.',
+    image_url: 'https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?q=80&w=800&auto=format&fit=crop',
+    location: 'Switzerland',
+    price_range: '$$$$$',
+    is_active: true,
+    created_at: new Date().toISOString(),
+  },
+  {
+    id: 'mock-resort-2',
+    region_id: 'mock-region-2',
+    name: 'Niseko Alpine Village',
+    description: 'World-renowned for its exceptional powder snow and premium villa accommodations in traditional Japanese style.',
+    image_url: 'https://images.unsplash.com/photo-1605540436563-3b6c405534d7?q=80&w=800&auto=format&fit=crop',
+    location: 'Japan',
+    price_range: '$$$$$',
+    is_active: true,
+    created_at: new Date().toISOString(),
+  },
+  {
+    id: 'mock-resort-3',
+    region_id: 'mock-region-3',
+    name: 'Chamonix Elite',
+    description: 'The birthplace of extreme Alpine sports, offering sophisticated luxury and access to legendary descents.',
+    image_url: 'https://images.unsplash.com/photo-1551524559-8af4e6624178?q=80&w=800&auto=format&fit=crop',
+    location: 'France',
+    price_range: '$$$$$',
+    is_active: true,
+    created_at: new Date().toISOString(),
+  },
+];
+
+export const mockLodgings: Lodging[] = [
+  {
+    id: 'mock-lodging-1',
+    resort_id: 'mock-resort-1',
+    name: 'Chalet Obsidian',
+    description: 'Ultra-luxurious Black Diamond-certified chalet with private ski-in/ski-out access and Michelin-star dining.',
+    image_url: 'https://images.unsplash.com/photo-1518733057094-95b53143d2a7?q=80&w=800&auto=format&fit=crop',
+    price_per_night: 2500,
+    capacity: 8,
+    amenities: ['Private Chef', 'Ski-in/Ski-out', 'Spa', 'Wine Cellar'],
+    is_active: true,
+    created_at: new Date().toISOString(),
+  },
+  {
+    id: 'mock-lodging-2',
+    resort_id: 'mock-resort-2',
+    name: 'Glacier Peak Lodge',
+    description: 'Panoramic glass-walled sanctuary offering 360-degree views of surrounding peaks and pristine wilderness.',
+    image_url: 'https://images.unsplash.com/photo-1584132967334-10e028bd69f7?q=80&w=800&auto=format&fit=crop',
+    price_per_night: 1800,
+    capacity: 6,
+    amenities: ['Onsen', 'Private Guide', 'Helipad', 'Mountain View'],
+    is_active: true,
+    created_at: new Date().toISOString(),
+  },
+  {
+    id: 'mock-lodging-3',
+    resort_id: 'mock-resort-3',
+    name: 'The Arctic Hideaway',
+    description: 'Exclusive adults-only retreat featuring aurora-view glass ceilings and Arctic-inspired wellness therapies.',
+    image_url: 'https://images.unsplash.com/photo-1470770841072-f978cf4d019e?q=80&w=800&auto=format&fit=crop',
+    price_per_night: 3200,
+    capacity: 4,
+    amenities: ['Aurora Alerts', 'Private Chef', 'Nordic Spa', 'Cave Bar'],
+    is_active: true,
+    created_at: new Date().toISOString(),
+  },
+];
+
+export const mockPasses: Pass[] = [
+  {
+    id: 'mock-pass-1',
+    resort_id: 'mock-resort-1',
+    name: 'Arctic Infinite Pass',
+    description: 'Unlimited access to all premium trails across our exclusive network of elite Alpine destinations.',
+    price: 1200,
+    duration_days: 7,
+    is_active: true,
+    created_at: new Date().toISOString(),
+  },
+  {
+    id: 'mock-pass-2',
+    resort_id: 'mock-resort-2',
+    name: 'Heliskiing Privilege Access',
+    description: 'Exclusive helicopter access to untouched powder fields with professional guide accompaniment.',
+    price: 3500,
+    duration_days: 3,
+    is_active: true,
+    created_at: new Date().toISOString(),
+  },
+];
